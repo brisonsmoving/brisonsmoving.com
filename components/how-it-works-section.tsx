@@ -1,45 +1,58 @@
-import { MessageCircle, Calculator, CheckCircle } from "lucide-react"
+const STEPS = [
+  {
+    number: "01",
+    title: "Tell Us What You Need",
+    description:
+      "Call or text to describe your moving or junk removal needs. No forms, no chatbots — a real conversation.",
+  },
+  {
+    number: "02",
+    title: "Get a Fair Quote",
+    description:
+      "Receive a transparent price with an honest timeline. No hidden fees, no surprises — just what you need to know.",
+  },
+  {
+    number: "03",
+    title: "We Handle the Heavy Lifting",
+    description:
+      "Sit back and relax while we complete the job — fast, careful, and friendly. Your stuff, treated right.",
+  },
+]
 
 export function HowItWorksSection() {
-  const steps = [
-    {
-      icon: <MessageCircle className="h-16 w-16 text-red-600" />,
-      title: "Tell us what you need",
-      description: "Contact us via chat or phone call to describe your moving or removal needs.",
-    },
-    {
-      icon: <Calculator className="h-16 w-16 text-red-600" />,
-      title: "Get a quote with timing",
-      description: "Receive a fair, transparent quote with estimated timing for your project.",
-    },
-    {
-      icon: <CheckCircle className="h-16 w-16 text-red-600" />,
-      title: "We handle the job",
-      description: "Sit back and relax while we complete your job fast, fair, and friendly.",
-    },
-  ]
-
   return (
-    <section id="how-it-works" className="py-20 bg-blue-50">
+    <section id="how-it-works" className="py-24 md:py-32 bg-[#0f1d36]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How It Works</h2>
-          <p className="text-xl text-gray-600">Simple, straightforward process from quote to completion</p>
+        <div className="text-center mb-16 md:mb-20">
+          <p className="text-gray-400 text-sm font-semibold tracking-[0.2em] uppercase mb-4">
+            How It Works
+          </p>
+          <h2 className="font-[family-name:var(--font-display)] text-4xl md:text-5xl lg:text-6xl text-white leading-tight">
+            THREE STEPS.
+            <br />
+            THAT&apos;S IT.
+          </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {steps.map((step, index) => (
-            <div key={index} className="text-center">
-              <div className="flex justify-center mb-6">
-                <div className="relative">
-                  {step.icon}
-                  <div className="absolute -top-2 -right-2 bg-red-600 text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold">
-                    {index + 1}
-                  </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-0 md:gap-8 relative">
+          {STEPS.map((step) => (
+            <div key={step.number} className="relative group pt-0 md:pt-0">
+              <div className="md:hidden mb-4" />
+
+              <div className="flex md:flex-col items-start md:items-start gap-5 md:gap-0">
+                <span className="font-[family-name:var(--font-display)] text-5xl md:text-6xl lg:text-7xl text-[#c41e3a] leading-none shrink-0 md:mb-6">
+                  {step.number}
+                </span>
+
+                <div className="md:mt-0">
+                  <h3 className="font-[family-name:var(--font-display)] text-xl md:text-2xl text-white mb-3">
+                    {step.title.toUpperCase()}
+                  </h3>
+                  <p className="text-gray-400 leading-relaxed max-w-xs">
+                    {step.description}
+                  </p>
                 </div>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-4">{step.title}</h3>
-              <p className="text-gray-600 leading-relaxed">{step.description}</p>
             </div>
           ))}
         </div>
