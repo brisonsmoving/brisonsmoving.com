@@ -7,13 +7,13 @@ const SERVICES = [
     icon: Truck,
     title: "Small Moves",
     description:
-      "Local residential moves with careful handling of your belongings. From bedrooms to full houses, we make your move smooth and stress-free — every item wrapped and handled like it&apos;s ours.",
+      "Local residential moves with careful handling of your belongings. From bedrooms to full houses, we make your move smooth and stress-free — every item wrapped and handled like it's ours.",
   },
   {
     icon: Trash2,
     title: "Junk Removal",
     description:
-      "Fast and eco-friendly removal of unwanted items. Old furniture, appliances, years of clutter — gone responsibly. We do the heavy lifting so you don&apos;t have to.",
+      "Fast and eco-friendly removal of unwanted items. Old furniture, appliances, years of clutter — gone responsibly. We do the heavy lifting so you don't have to.",
   },
 ]
 

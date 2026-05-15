@@ -18,7 +18,7 @@ export function Footer() {
           </div>
 
           <p className="text-gray-500 text-xs text-center md:text-right">
-            &copy; {new Date().getFullYear()} Brison&apos;s Moving &amp; Junk Removal, LLC.
+            &copy; {new Date().getFullYear()} &nbsp;Brison&apos;s Moving &amp; Junk Removal, LLC.
             All rights reserved.
           </p>
         </div>
