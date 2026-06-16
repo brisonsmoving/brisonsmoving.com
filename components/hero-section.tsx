@@ -16,7 +16,7 @@ export function HeroSection() {
           <div>
             <div className="inline-flex items-center gap-1.5 bg-white/10 text-gray-200 text-xs font-medium px-3 py-1.5 mb-8 tracking-wide">
               <Star size={12} className="fill-yellow-400 text-yellow-400" />
-              ALPHARETTA, GA
+              ALPHARETTA, GA & SURROUNDING AREAS
             </div>
 
             <h1 className="font-[family-name:var(--font-display)] text-4xl sm:text-5xl md:text-6xl lg:text-6xl text-white leading-[1.02] tracking-tight">
@@ -44,7 +44,7 @@ export function HeroSection() {
                 Licensed &amp; Insured
               </span>
               <span className="bg-white/10 text-gray-200 text-xs font-medium px-3 py-1.5">
-                Since 2019 · 1000+ Jobs
+                500+ Jobs
               </span>
             </div>
 
